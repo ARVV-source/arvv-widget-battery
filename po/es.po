@@ -1,0 +1,46 @@
+# Spanish translation for ARVV Battery Widget.
+# SPDX-License-Identifier: GPL-3.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: arvv-widget-battery\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "No battery"
+msgstr "Sin batería"
+
+msgid "Charging, full in %1"
+msgstr "Cargando, lista en %1"
+
+msgid "Charging"
+msgstr "Cargando"
+
+msgid "%1 left"
+msgstr "Quedan %1"
+
+msgid "On battery"
+msgstr "Con batería"
+
+msgid "Full"
+msgstr "Llena"
+
+msgid "Plugged in, paused"
+msgstr "Conectada, en pausa"
+
+msgid "%1 min"
+msgstr "%1 min"
+
+msgid "%1 h %2 min"
+msgstr "%1 h %2 min"
+
+msgid "Charging at %1 W"
+msgstr "Entran %1 W"
+
+msgid "Using %1 W"
+msgstr "Gasta %1 W"
+
+msgid "Health %1%"
+msgstr "Salud %1%"
