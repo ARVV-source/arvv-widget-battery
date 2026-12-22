@@ -63,7 +63,11 @@ if [[ ! -d $target ]]; then
 elif ! diff -rq package "$target" >/dev/null; then
   kpackagetool6 -t Plasma/Applet -u package; updated=yes
 fi
-echo "Widget: $(qdbus-qt6 org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.evaluateScript "$(cat widget.js)")"
+if compgen -G '/sys/class/power_supply/BAT*' >/dev/null; then
+  echo "Widget: $(qdbus-qt6 org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.evaluateScript "$(cat widget.js)")"
+else
+  echo "Widget: not added, this computer has no battery"
+fi
 if [[ $updated == yes ]]; then
   echo "To see the changes: systemctl --user restart plasma-plasmashell"
 fi
