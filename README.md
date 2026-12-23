@@ -1,4 +1,4 @@
-# ARVV Battery Widget
+# Terreverte Battery Widget
 
 Charge, time left, watts and battery health for the KDE Plasma 6 desktop. It uses the system colors.
 

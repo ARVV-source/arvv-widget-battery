@@ -1,8 +1,8 @@
-# Spanish translation for ARVV Battery Widget.
+# Spanish translation for Terreverte Battery Widget.
 # SPDX-License-Identifier: GPL-3.0-or-later
 msgid ""
 msgstr ""
-"Project-Id-Version: arvv-widget-battery\n"
+"Project-Id-Version: terreverte-widget-battery\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"

@@ -1,9 +1,9 @@
 {
     "KPackageStructure": "Plasma/Applet",
     "KPlugin": {
-        "Id": "arvv.widget.battery",
-        "Name": "ARVV Battery Widget",
-        "Name[es]": "ARVV Widget Batería",
+        "Id": "terreverte.widget.battery",
+        "Name": "Terreverte Battery Widget",
+        "Name[es]": "Terreverte Widget Batería",
         "Description": "Battery charge, time left, watts and health",
         "Description[es]": "Carga, tiempo, watts y salud de la batería",
         "Icon": "battery-good",
